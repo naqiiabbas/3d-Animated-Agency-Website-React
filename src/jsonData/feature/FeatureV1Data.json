@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "thumb": "project-1.png",
+    "projectName": "Affiliate Growth Hub",
+    "subTitle1": "We managed a complete affiliate program setup,",
+    "subTitle2": "scaling partnerships that boosted client revenue.",
+    "info": "Affiliate Management",
+    "date": "May 6th, 2024"
+  },
+  {
+    "id": 2,
+    "thumb": "project-2.png",
+    "projectName": "Clicks to Conversions",
+    "subTitle1": "A data-driven paid ads campaign that delivered",
+    "subTitle2": "consistent leads and higher ROI for the client.",
+    "info": "Paid Advertising",
+    "date": "April 12th, 2024"
+  },
+  {
+    "id": 3,
+    "thumb": "project-3.png",
+    "projectName": "Organic Visibility Boost",
+    "subTitle1": "Through tailored SEO strategies, we helped our client",
+    "subTitle2": "rank higher and dominate search results.",
+    "info": "SEO Strategy",
+    "date": "March 1st, 2024"
+  }
+]

@@ -1,0 +1,107 @@
+[
+    {
+        "id": 1,
+        "text": "Adexperto helped us launch a strong brand identity that perfectly captured our vision.",
+        "thumb": "testimonial1.png",
+        "name": "Sarah Khan",
+        "designation": "Lumina Tech"
+    },
+    {
+        "id": 2,
+        "text": "Their SEO strategies brought us consistent leads and boosted our online presence.",
+        "thumb": "testimonial1.png",
+        "name": "David Lee",
+        "designation": "Urban Motors"
+    },
+    {
+        "id": 3,
+        "text": "Adexperto built a custom e-commerce site that made our sales process seamless.",
+        "thumb": "testimonial1.png",
+        "name": "Ayesha Malik",
+        "designation": "Glow Beauty"
+    },
+    {
+        "id": 4,
+        "text": "We collaborated on a digital marketing campaign that delivered exceptional ROI.",
+        "thumb": "testimonial1.png",
+        "name": "James Carter",
+        "designation": "Nova Solutions"
+    },
+    {
+        "id": 5,
+        "text": "Our website redesign with Adexperto transformed user experience and increased conversions.",
+        "thumb": "testimonial1.png",
+        "name": "Amna Rauf",
+        "designation": "Style Studio"
+    },
+    {
+        "id": 6,
+        "text": "Their team combined creativity with strategy to give our startup a competitive edge.",
+        "thumb": "testimonial1.png",
+        "name": "Omar Sheikh",
+        "designation": "NextGen Ventures"
+    },
+    {
+        "id": 7,
+        "text": "Adexperto’s content strategy built authority for our brand in a crowded market.",
+        "thumb": "testimonial1.png",
+        "name": "Emily Brown",
+        "designation": "Bright Path Consulting"
+    },
+    {
+        "id": 8,
+        "text": "From design to development, their professionalism and attention to detail stood out.",
+        "thumb": "testimonial1.png",
+        "name": "Ali Hassan",
+        "designation": "Prime Logistics"
+    },
+    {
+        "id": 9,
+        "text": "Adexperto guided us through a complete digital transformation with measurable impact.",
+        "thumb": "testimonial1.png",
+        "name": "Maria Lopez",
+        "designation": "EcoLiving"
+    },
+    {
+        "id": 10,
+        "text": "Their branding work gave us a modern identity that resonates with our audience.",
+        "thumb": "testimonial1.png",
+        "name": "Daniel Smith",
+        "designation": "CoreX Technologies"
+    },
+    {
+        "id": 11,
+        "text": "We saw remarkable growth in organic traffic after their SEO campaign.",
+        "thumb": "testimonial1.png",
+        "name": "Fatima Zahra",
+        "designation": "HealthHub"
+    },
+    {
+        "id": 12,
+        "text": "Adexperto’s design team created visuals that truly connect with our customers.",
+        "thumb": "testimonial1.png",
+        "name": "Robert Green",
+        "designation": "Vista Real Estate"
+    },
+    {
+        "id": 13,
+        "text": "Their PPC management gave us better results at a fraction of previous costs.",
+        "thumb": "testimonial1.png",
+        "name": "Iqra Javed",
+        "designation": "Fashion Forward"
+    },
+    {
+        "id": 14,
+        "text": "Adexperto is more than an agency; they’re a reliable long-term partner for growth.",
+        "thumb": "testimonial1.png",
+        "name": "Chris Johnson",
+        "designation": "Global Trade Corp"
+    },
+    {
+        "id": 15,
+        "text": "They exceeded our expectations with both creativity and technical expertise.",
+        "thumb": "testimonial1.png",
+        "name": "Nadia Ahmed",
+        "designation": "EduSmart"
+    }
+]

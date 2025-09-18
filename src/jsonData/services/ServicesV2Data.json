@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "activeClass": "active",
+    "thumb": "service1.png",
+    "title": "Data-Driven Marketing Strategy",
+    "text": "At Adexperto, we craft marketing strategies built on data and research. Every campaign is designed to align with client goals, ensuring targeted reach, measurable results, and consistent performance improvements across multiple digital channels."
+  },
+  {
+    "id": 2,
+    "activeClass": "",
+    "thumb": "service2.png",
+    "title": "Performance Advertising Campaigns",
+    "text": "We specialize in managing high-performance ad campaigns across Google, Meta, and other platforms. Our focus is on maximizing ROI by optimizing ad spend, enhancing audience targeting, and driving measurable conversions for every client."
+  },
+  {
+    "id": 3,
+    "activeClass": "",
+    "thumb": "service3.png",
+    "title": "Comprehensive Client Support",
+    "text": "Adexperto is built around client success. From campaign setup to ongoing optimization, we provide hands-on support and clear reporting. Our team ensures businesses not only grow but also maintain a strong digital presence long term."
+  }
+]

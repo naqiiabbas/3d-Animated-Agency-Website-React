@@ -1,0 +1,46 @@
+[
+  {
+    "id": 1,
+    "activeClass": "active",
+    "name": "Google Ads Management",
+    "thumb": "service1.png",
+    "thumbFull1": "service-single1-1.jpg",
+    "thumbFull2": "service-single1-2.jpg",
+    "text": "Maximize ROI with highly targeted Google Ads campaigns designed to capture leads, boost conversions, and grow your business.",
+    "price": "3000",
+    "icon": "service-icon1.svg"
+  },
+  {
+    "id": 2,
+    "activeClass": "",
+    "name": "Paid Social Campaigns",
+    "thumb": "service2.png",
+    "thumbFull1": "service-single2-1.jpg",
+    "thumbFull2": "service-single2-2.jpg",
+    "text": "Engage the right audience on Facebook, Instagram, TikTok, and LinkedIn with data-driven paid social strategies.",
+    "price": "4000",
+    "icon": "service-icon1.svg"
+  },
+  {
+    "id": 3,
+    "activeClass": "",
+    "name": "SEO Optimization",
+    "thumb": "service3.png",
+    "thumbFull1": "service-single3-1.jpg",
+    "thumbFull2": "service-single3-2.jpg",
+    "text": "Improve your rankings, increase organic traffic, and capture high-intent customers with proven SEO techniques.",
+    "price": "3500",
+    "icon": "service-icon1.svg"
+  },
+  {
+    "id": 4,
+    "activeClass": "",
+    "name": "Performance Marketing",
+    "thumb": "service4.png",
+    "thumbFull1": "service-single4-1.jpg",
+    "thumbFull2": "service-single4-2.jpg",
+    "text": "We scale your brand with ROI-focused campaigns across search, display, affiliates, and programmatic advertising.",
+    "price": "4500",
+    "icon": "service-icon1.svg"
+  }
+]

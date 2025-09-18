@@ -1,0 +1,18 @@
+[
+    {
+        "id": 4,
+        "thumb": "team5.png",
+        "name": "Zeeshan Habib",
+        "designation": "Co-Founder & Partner",
+        "text": "Zeeshan drives Adexperto’s vision with his strategic insight and dedication to delivering impactful digital solutions that help businesses grow.",
+        "delay": 0
+    },
+    {
+        "id": 5,
+        "thumb": "team5.png",
+        "name": "Raza Dilber",
+        "designation": "Co-Founder & Partner",
+        "text": "Raza brings creativity and leadership to Adexperto, ensuring clients get innovative strategies and results-focused execution for lasting success.",
+        "delay": 200
+    }
+]
